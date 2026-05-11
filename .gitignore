@@ -68,13 +68,13 @@ ENV/
 *~
 .DS_Store
 
-# Data files (keep raw data but ignore processed data if needed)
+# Data files
+data/raw/
 data/processed/
 data/output/
 *.csv
 *.xlsx
 *.json
-!data/raw/newsData/raw_analyst_ratings.csv
 
 # Model files
 *.pkl
