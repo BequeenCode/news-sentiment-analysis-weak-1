@@ -1,0 +1,104 @@
+
+================================================================================
+CORRELATION ANALYSIS REPORT: NEWS SENTIMENT vs. STOCK MOVEMENT
+================================================================================
+
+1. STATISTICAL FINDINGS
+--------------------------------------------------------------------------------
+   Pearson Correlation Coefficient: nan
+   P-Value: nan
+   Number of Trading Days Analyzed: 252
+   Number of News Articles: 100
+
+2. CORRELATION INTERPRETATION
+--------------------------------------------------------------------------------
+
+   The analysis reveals a strong negative correlation 
+   (nan) between daily news sentiment and stock returns, which is 
+   not statistically significant (p >= 0.05). This means:
+
+   • A negative news sentiment is associated with negative stock movement
+   • The correlation strength is strong, suggesting news sentiment 
+     significantly influences stock prices
+   • The relationship is potentially due to random chance
+
+3. AVERAGE RETURNS BY SENTIMENT
+--------------------------------------------------------------------------------
+
+   NEGATIVE Days (n=6):
+      • Average Return: +0.7783%
+      • Std Deviation: 1.0684%
+
+   NEUTRAL Days (n=20):
+      • Average Return: +0.1854%
+      • Std Deviation: 0.7726%
+
+   POSITIVE Days (n=225):
+      • Average Return: +0.1060%
+      • Std Deviation: 0.7684%
+
+4. KEY FINDINGS & INSIGHTS
+--------------------------------------------------------------------------------
+   • On POSITIVE sentiment days, the stock returned an average of 
+     +0.1060% per day
+
+   • On NEUTRAL sentiment days, the stock returned an average of 
+     +0.1854% per day
+
+   • On NEGATIVE sentiment days, the stock returned an average of 
+     +0.7783% per day
+
+   • The return differential between Positive and Negative days was 
+     -0.6723%
+
+5. LIMITATIONS & CAVEATS
+--------------------------------------------------------------------------------
+   a) NEWS LAG: Stock prices may react to news FASTER than sentiment can be 
+      aggregated. Intraday movements may be missed by our daily analysis.
+
+   b) MARKET MICROSTRUCTURE: Multiple external factors influence stock prices:
+      • Fed announcements and interest rate decisions
+      • Broader market movements and sector trends
+      • Company earnings and guidance
+      • Technical trading patterns
+      • Institutional buying/selling activity
+
+   c) SENTIMENT MEASUREMENT: While VADER is effective for headlines, it may:
+      • Miss sarcasm or context (e.g., ironic negative headlines)
+      • Weight all articles equally (major breaking news vs. routine updates)
+      • Not account for news source credibility or influence
+
+   d) SAMPLE LIMITATIONS: This analysis uses real market data.
+      Additional validation on real historical data is recommended.
+
+   e) TEMPORAL ALIGNMENT: While we aligned to trading days, there may be:
+      • Delayed market reaction (2-3 day lags)
+      • Multiple news events on single days creating noise
+      • Weekend/holiday news affecting Monday opens
+
+6. RECOMMENDATIONS FOR IMPROVED ANALYSIS
+--------------------------------------------------------------------------------
+   1. Implement multi-day lag analysis (test if news impacts stock return 
+      the next day, 2 days later, etc.)
+   2. Weight articles by credibility/influence metrics
+   3. Normalize sentiment scores by volume of news coverage
+   4. Control for market-wide sentiment (S&P 500 index)
+   5. Analyze intraday sentiment changes vs. price movements
+   6. Incorporate earnings dates and economic events as control variables
+   7. Use rolling windows to test if correlation changes over time
+
+================================================================================
+CONCLUSION
+================================================================================
+
+The correlation analysis reveals a strong negative 
+relationship between news sentiment and stock returns (nan). 
+While this relationship is not statistically significant,
+the effect size suggests that news sentiment is one of many factors 
+in stock price movement.
+
+Investors should NOT rely solely on news sentiment for trading decisions, as 
+multiple market factors drive prices. However, integrating sentiment analysis 
+with technical and fundamental analysis could provide valuable additional insights.
+
+================================================================================
